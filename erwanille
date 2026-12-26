@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erwanil — Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.8rem; }
+    p { color: #cbd5e1; line-height: 1.5; margin: 0 0 20px; }
+    .badge {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">GitHub Pages actif</div>
+    <h1>Bienvenue sur Erwanil</h1>
+    <p>Première page publiée avec succès. Tu pourras modifier ce fichier plus tard pour ajouter ton menu, tes liens ou ton jeu.</p>
+  </main>
+</body>
+</html>
